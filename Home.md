@@ -1,3 +1,5 @@
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Node-red-icon.png" alt="Node-RED logo" width="200"/>
+
 # Welcome to the [Node-RED Quantum](https://flows.nodered.org/node/node-red-contrib-quantum/in/n6j1DdfId4b8) wiki!
 
 **Node-RED Quantum** provides a set of nodes to build and run quantum computing algorithms within Node-RED.
