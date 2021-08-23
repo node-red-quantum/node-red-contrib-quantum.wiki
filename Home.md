@@ -1,4 +1,4 @@
-<div height="500px" style="padding-bottom:100px">
+<div style="padding-bottom:100px">
     <div style="float:left; width:20%;">
         <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Node-red-icon.png" alt="Node-RED" height="200px"/>
     </div>
