@@ -1,3 +1,3 @@
-## Grover's
+## Grover's Algorithm
 
-## Shor's
+## Shor's Algorithm
