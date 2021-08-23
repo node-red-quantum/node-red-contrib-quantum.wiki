@@ -1,4 +1,6 @@
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Node-red-icon.png" alt="Node-RED logo" width="200"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Node-red-icon.png" alt="Node-RED logo" width="100"/>
+<img src="https://www.quantumlah.org/images/highlight/highlight_qiskit-logo.jpg" alt="Qiskit logo" width="100"/>
+
 
 # Welcome to the [Node-RED Quantum](https://flows.nodered.org/node/node-red-contrib-quantum/in/n6j1DdfId4b8) wiki!
 
