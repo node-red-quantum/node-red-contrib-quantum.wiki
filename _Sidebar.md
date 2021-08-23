@@ -1,3 +1,4 @@
 # Table of contents
 
-[Welcome](Home)
+[Introduction](Home)
+[Buidling quantum circuits](Building Quantum Circuits)
