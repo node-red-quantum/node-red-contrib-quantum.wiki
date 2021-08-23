@@ -1,1 +1,1 @@
-# [Node-RED Quantum](https://flows.nodered.org/node/node-red-contrib-quantum/in/n6j1DdfId4b8)Welcome to the Node-RED Quantum wiki!
+# Welcome to the [Node-RED Quantum](https://flows.nodered.org/node/node-red-contrib-quantum/in/n6j1DdfId4b8) wiki!
