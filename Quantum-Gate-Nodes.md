@@ -1,4 +1,4 @@
-## Identity Gate* node
+## Identity Gate
 
 ## NOT Gate
 
