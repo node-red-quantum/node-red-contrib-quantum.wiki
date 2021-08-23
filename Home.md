@@ -1,5 +1,12 @@
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Node-red-icon.png" alt="Node-RED logo" width="100"/>
-<img src="https://www.quantumlah.org/images/highlight/highlight_qiskit-logo.jpg" alt="Qiskit logo" width="100"/>
+<div height="500px" style="padding-bottom:100px">
+    <div style="float:left; width:20%;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Node-red-icon.png" alt="Node-RED" height="200px"/>
+    </div>
+    <p style="font-size:50pt; text-align:center; float:left; margin-top: 30px; width:20%;">&</p>
+    <div style="float:left; width:60%;">
+        <img src="https://repository-images.githubusercontent.com/161550823/42869700-c4cc-11e9-9e6c-497e53a7d861" alt="Qiskit" height="200px"/>
+    </div>
+</div>
 
 
 # Welcome to the [Node-RED Quantum](https://flows.nodered.org/node/node-red-contrib-quantum/in/n6j1DdfId4b8) wiki!
