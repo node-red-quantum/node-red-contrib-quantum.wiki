@@ -1,3 +1,3 @@
 # Table of contents
 
-[[Home]]
+[Welcome][Home]
