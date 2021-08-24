@@ -1,4 +1,4 @@
-## Circuit initialisation nodes
+## Circuit initialisation [nodes](Circuit-Initialisation-Nodes)
 
 ## Qubit control nodes
 
