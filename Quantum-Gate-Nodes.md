@@ -1,3 +1,5 @@
+# Single Qubit Quantum Gates
+
 ## Identity Gate
 
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/identity-gate/node-appearance.png" alt="Node appearance" width="100"/>
@@ -50,6 +52,7 @@
 
 
 
+# Multi Qubits Quantum Gates
 
 
 ## CNOT Gate
