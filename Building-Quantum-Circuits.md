@@ -1,7 +1,7 @@
-## Circuit initialisation [nodes](Circuit-Initialisation-Nodes)
+* Circuit initialisation [nodes](Circuit-Initialisation-Nodes)
 
-## Qubit control nodes
+* Qubit control nodes
 
-## Quantum gate nodes
+* Quantum gate nodes
 
-## Circuit output nodes
+* Circuit output nodes
