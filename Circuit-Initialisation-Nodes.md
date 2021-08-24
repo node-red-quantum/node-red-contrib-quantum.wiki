@@ -1,6 +1,6 @@
 ## Quantum Circuit 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/quantum-circuit/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/node-appearance.png" alt="Node appearance" width="100"/>
 <br /><br />
 <p>
     This node initialises a quantum circuit. 
@@ -37,8 +37,8 @@
     <br /><br />
 </p>
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/quantum-circuit/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/quantum-circuit/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/input.png" alt="Node input" width="500"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/output.png" alt="Node output" width="500"/>
 
 <p> 
     <br />
@@ -55,11 +55,11 @@
 
 ## Quantum Register
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/quantum-register/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/node-appearance.png" alt="Node appearance" width="100"/>
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/quantum-register/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/quantum-register/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/input.png" alt="Node input" width="500"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/output.png" alt="Node output" width="500"/>
 
 
 
@@ -68,10 +68,10 @@
 
 ## Classical Register
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/classical-register/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/classical-register/node-appearance.png" alt="Node appearance" width="100"/>
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum/classical-register/input.png" alt="Node input" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/classical-register/input.png" alt="Node input" width="500"/>
 
 
 

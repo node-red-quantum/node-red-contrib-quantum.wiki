@@ -10,4 +10,4 @@ This module is a user-friendly library that is suitable for new quantum computin
 
 This Node-RED library was developed in the context of a [UCL IXN](https://www.ucl.ac.uk/computer-science/collaborate/ucl-industry-exchange-network-ucl-ixn) partnership with [IBM](https://www.ibm.com/uk-en). Defined and arranged by IBM, the project was allocated to students from UCL's computer science department as part of their Master's thesis. 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-random-number.png" alt="Quantum random number generator" width="1000"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-circuit-examples/quantum-random-number.png" alt="Quantum random number generator" width="1000"/>
