@@ -40,14 +40,10 @@
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/input.png" alt="Node input" width="500"/><br />
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/output.png" alt="Node output" width="500"/>
 
-<p> 
-    <br />
-    <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html">Quantum Circuit - Qiskit documentation</a>
-    <br /><br />
-    <a href="https://flows.nodered.org/node/node-red-contrib-quantum">Node-RED Quantum documentation - Node-RED website</a><br/>
-    <a href="https://www.npmjs.com/package/node-red-contrib-quantum">Node-RED Quantum documentation - NPM website</a>
-    <br /><br />
-</p>
+<br />
+<a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html">Quantum Circuit - Qiskit documentation</a>
+<br /><br />
+
 
 
 

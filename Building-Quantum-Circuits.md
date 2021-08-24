@@ -1,4 +1,4 @@
-* Circuit initialisation nodes 
+* **Circuit initialisation nodes**
 
     [<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/circuit-initialisation-palette.png" alt="Circuit initialisation node palette" height="100px"/>](Circuit-Initialisation-Nodes)
     <br />
@@ -7,7 +7,7 @@
 
     <br /><br />
 
-* Qubit control nodes
+* **Qubit control nodes**
 
     [<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit-control-palette.png" alt="Qubit control node palette" height="100px"/>](Qubit-Control-Nodes)
     <br />
@@ -18,7 +18,7 @@
 
 
 
-* Quantum gate nodes
+* **Quantum gate nodes** 
   
     * Single qubit quantum gates
 
@@ -41,7 +41,7 @@
         <br /><br />
 
 
-* Circuit output nodes
+* **Circuit output nodes**
 
     [<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/circuit-output-palette.png" alt="Circuit output node palette" height="100px"/>](Circuit-Output-Nodes)
     <br />
