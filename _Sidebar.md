@@ -39,4 +39,4 @@
       * [IBM Quantum System](Circuit-Output-Nodes/#ibm-quantum-system)
 
 * [Pre-defined quantum algorithms](Quantum-Algorithm-Nodes)
-   * [Grover's Algorithm](Quantum-Algorithm-Nodes/#grover's-algorithm)
+   * [Grover's Algorithm](Quantum-Algorithm-Nodes/#grover-s-algorithm)
