@@ -11,7 +11,7 @@
 <br /><br />
 
 **This node applies Grover's algorithm to find specified bit string value in the search space**
-<br /><br />
+<br />
 
 ### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-algorithms-nodes/grovers/input.png" alt="Node input" width="650px"/><br />
