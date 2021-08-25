@@ -31,5 +31,11 @@
          * [Multi-Controlled-U Gate](Quantum-Gate-Nodes/#multi-controlled-u-gate)
 
    * [IV - Circuit output nodes](Circuit-Output-Nodes)
+      * [Measure](Circuit-Output-Nodes/#measure)
+      * [Bloch Sphere](Circuit-Output-Nodes/#bloch-sphere)
+      * [Circuit Diagram](Circuit-Output-Nodes/#circuit-diagram)
+      * [Script](Circuit-Output-Nodes/#script)
+      * [Local Simulator](Circuit-Output-Nodes/#local-simulator)
+      * [IBM Quantum System](Circuit-Output-Nodes/#ibm-quantum-system)
 
 * [Pre-defined quantum algorithms](Quantum-Algorithm-Nodes)
