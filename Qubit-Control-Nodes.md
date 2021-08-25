@@ -13,8 +13,10 @@ This node does not affect the state of the input qubit. It only displays
 the qubit label under the node and passes the qubit as output.
 <br/><br/>
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/output.png" alt="Node output" width="650px"/>
 
 <br /><br />
@@ -29,8 +31,10 @@ the qubit label under the node and passes the qubit as output.
 **This node resets a qubit back to its initial state: the 0 state.**
 <br /><br />
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.reset">Reset qubit - Qiskit documentation</a>
@@ -56,8 +60,10 @@ To do this, open the node properties and select the number of qubits objects
 that the barrier node will be expecting, before allowing them to continue running.
 <br/><br/>
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.barrier">Barrier - Qiskit documentation</a>
@@ -83,11 +89,12 @@ Such considerations are automatically handled by the quantum computing language 
 the user does not have to worry about the physical position of qubits.
 <br/><br/>
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-gates/more-circuit-identities.html#swapping">SWAP gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.swap">SWAP gate - Qiskit documentation</a>
 <br/><br/>
-

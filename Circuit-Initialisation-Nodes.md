@@ -65,8 +65,10 @@ Please be aware that the number of <i>Quantum Register</i> and <i>Classical Regi
 the numbers specified in the <i>Quantum Circuit</i> node's properties.
 <br /><br />
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumRegister.html#qiskit.circuit.QuantumRegister">Quantum Register - Qiskit documentation</a>
@@ -94,11 +96,8 @@ Please be aware that the number of <i>Quantum Register</i> and <i>Classical Regi
 the numbers specified in the <i>Quantum Circuit</i> node's properties.
 <br /><br />
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/classical-register/input.png" alt="Node input" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.ClassicalRegister.html#qiskit.circuit.ClassicalRegister">Classical Register - Qiskit documentation</a>
 <br /><br />
-
-
-

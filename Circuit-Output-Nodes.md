@@ -24,8 +24,10 @@ is not representative of the qubit state before the measurement.<br/>
 Please measure the qubits at the end of the quantum circuit or reset them after a measurement.
 <br/><br/>
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/measure/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/measure/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/representing-qubit-states.html#rules-measurement">Qubit measurement - Qiskit textbook</a><br/>
@@ -62,8 +64,10 @@ For more details on the <b>Bloch Sphere</b> representation of qubit states, plea
 <i>Details</i> section of the <i>Quantum Circuit</i> node.
 <br /><br />
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/bloch-sphere/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/bloch-sphere/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/representing-qubit-states.html#bloch-sphere-2">Bloch Sphere - Qiskit textbook</a><br />
@@ -98,8 +102,10 @@ It is a common feature in Qiskit to generate visual representations of your circ
 debugging since it is often easier to visualise a quantum circuit rather than reading the equivalent python code.
 <br /><br />
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/circuit-diagram/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/circuit-diagram/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.draw">Circuit Diagram - Qiskit documentation</a>
@@ -125,8 +131,10 @@ If not all qubit objects are connected, the node will assume that
 the circuit has not finished running and will wait indefinitely.
 <br /><br />
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/script/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/script/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/preface.html">Qiskit textbook</a>
@@ -166,8 +174,10 @@ For more information about qubit measurements, please refer to the <i>Measure</i
 This node makes use of Qiskit's local QASM simulator. 
 <br /><br />
 
-
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/local-simulator/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/local-simulator/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.providers.aer.QasmSimulator.html">QASM simulator - Qiskit documentation</a> <br/>
@@ -238,13 +248,12 @@ The 'counts' refer to the number of shots that resulted in each output of the ci
 For more information about qubit measurements, please refer to the <i>Measure</i> node documentation.
 <br /><br />
 
+### Input
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/ibm-quantum-system/input.png" alt="Node input" width="650px"/><br />
+
+### Output
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/ibm-quantum-system/output.png" alt="Node output" width="650px"/>
 
 <a href="https://quantum-computing.ibm.com/services/docs/services/manage/systems/">About IBM Quantum Systems</a> <br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.result.Result.html#qiskit.result.Result.get_counts">Counts output - Qiskit documentation</a>
 <br /><br />
-
-
-
-
