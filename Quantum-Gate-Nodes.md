@@ -70,7 +70,7 @@ In terms of the <b>Bloch Sphere</b>, this corresponds to a rotation of the spher
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.rx">X-axis rotation - Qiskit documentation</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.ry">Y-axis rotation - Qiskit documentation</a><br/>
-<a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.rz">Z-axis rotation - Qiskit documentation</a><br/>
+<a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.rz">Z-axis rotation - Qiskit documentation</a>
 <br/><br/>
 
 
@@ -206,8 +206,7 @@ then the combined state of the 2 qubits will be:
     <li>'00' with 25% probability</li>
     <li>'11' with 75% probability</li>
 </ul>
-The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.
-<br/><br/>
+The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.<br/>
 <a href="https://qiskit.org/textbook/ch-gates/multiple-qubits-entangled-states.html#entangled">Entanglement - Qiskit textbook</a>
 <br />  
 
@@ -251,8 +250,7 @@ then the combined state of the 3 qubits will be:
     <li>'10 0' with 25% probability</li>
     <li>'11 1' with 25% probability</li>
 </ul>
-The 3 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.
-<br/><br/>
+The 3 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.<br/>
 <a href="https://qiskit.org/textbook/ch-gates/multiple-qubits-entangled-states.html#entangled">Entanglement - Qiskit textbook</a>  
 <br/>
 
@@ -306,8 +304,7 @@ then the combined state of the 2 qubits will be:
     <li>'00' with 25% probability</li>
     <li>'11' with 75% probability</li>
 </ul>
-The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.
-<br/><br/>
+The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.<br/>
 <a href="https://qiskit.org/textbook/ch-gates/multiple-qubits-entangled-states.html#entangled">Entanglement - Qiskit textbook</a>  
 <br />
 
@@ -362,8 +359,7 @@ Then the combined state of the 3 qubits will be:
     <li>'10 0' with 25% probability</li>
     <li>'11 1' with 25% probability</li>
 </ul>
-The 3 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.
-<br/><br/>
+The 3 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</b>.<br/>
 <a href="https://qiskit.org/textbook/ch-gates/multiple-qubits-entangled-states.html#entangled">Entanglement - Qiskit textbook</a>  
 <br/>
 
