@@ -4,7 +4,7 @@
 
 * [Buidling quantum circuits](Building-Quantum-Circuits)
 
-   * [I - Circuit initialisation nodes](Circuit-Initialisation-Nodes)
+  * [I - Circuit initialisation nodes](Circuit-Initialisation-Nodes)
       * [Quantum Circuit](Circuit-Initialisation-Nodes/#quantum-circuit)
       * [Quantum Register](Circuit-Initialisation-Nodes/#quantum-register)
       * [Classical Register](Circuit-Initialisation-Nodes/#classical-register)
