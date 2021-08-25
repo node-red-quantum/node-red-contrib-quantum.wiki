@@ -17,6 +17,13 @@
 
    * [III - Quantum gate nodes](Quantum-Gate-Nodes)
       * [Single qubit quantum gates](Quantum-Gate-Nodes/#single-qubit-quantum-gates)
+         * [Identity Gate](Quantum-Gate-Nodes/##identity-gate)
+         * [NOT Gate](Quantum-Gate-Nodes/##not-gate)
+         * [Rotation Gate](Quantum-Gate-Nodes/##rotation-gate)
+         * [Phase Gate](Quantum-Gate-Nodes/##phase-gate)
+         * [Unitary Gate](Quantum-Gate-Nodes/##unitary-gate)
+         * [Hadamard Gate](Quantum-Gate-Nodes/##hadamard-gate)
+
       * [Multi qubits quantum gates](Quantum-Gate-Nodes/#multi-qubits-quantum-gates)
 
    * [IV - Circuit output nodes](Circuit-Output-Nodes)
