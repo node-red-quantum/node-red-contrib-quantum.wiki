@@ -1,10 +1,4 @@
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-algorithms-nodes/quantum-algorithms-palette.png" alt="Quantum algorithms node palette" width="150px"/>
-<br /><br />
-
-
-
-
 ## Grover's Algorithm
 
 <img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-algorithms-nodes/grovers/node-appearance.png" alt="Node appearance" width="150px"/>
