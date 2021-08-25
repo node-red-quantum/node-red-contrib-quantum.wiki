@@ -25,6 +25,10 @@
          * [Hadamard Gate](Quantum-Gate-Nodes/#hadamard-gate)
 
       * [Multi qubits quantum gates](Quantum-Gate-Nodes/#multi-qubits-quantum-gates)
+         * [CNOT Gate](Quantum-Gate-Nodes/#cnot-gate)
+         * [TOFFOLI Gate](Quantum-Gate-Nodes/#toffoli-gate)
+         * [Controlled-U Gate](Quantum-Gate-Nodes/#controlled-u-gate)
+         * [Multi-Controlled-U Gate](Quantum-Gate-Nodes/#multi-controlled-u-gate)
 
    * [IV - Circuit output nodes](Circuit-Output-Nodes)
 
