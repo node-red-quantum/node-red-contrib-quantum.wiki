@@ -10,8 +10,8 @@
 **It does not affect the state of the qubit.**
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/identity-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/identity-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/identity-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/identity-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/single-qubit-gates.html#igate">Identity gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.i">Identity gate - Qiskit documentation</a>
@@ -32,8 +32,8 @@
 In terms of the <b>Bloch Sphere</b>, this corresponds to a reflection of the sphere along the x-axis.
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/not-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/not-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/not-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/not-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/single-qubit-gates.html#xgate">NOT gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.x">NOT gate - Qiskit documentation</a>
@@ -56,8 +56,8 @@ drag the slider to specify the angle of rotation (in radians).
 In terms of the <b>Bloch Sphere</b>, this corresponds to a rotation of the sphere along the specified axis.
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/rotation-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/rotation-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/rotation-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/rotation-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.rx">X-axis rotation - Qiskit documentation</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.ry">Y-axis rotation - Qiskit documentation</a><br/>
@@ -87,8 +87,8 @@ However, in terms of qubit state, a phase shift differs from a z-rotation by a g
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/phase-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/phase-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/phase-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/phase-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/single-qubit-gates.html#rzgate">Phase gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.p">Phase gate - Qiskit documentation</a>
@@ -121,8 +121,8 @@ the y and z-axis along with a phase shift.
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/unitary-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/unitary-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/unitary-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/unitary-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/single-qubit-gates.html#generalU">Unitary gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.u">Unitary gate - Qiskit documentation</a>
@@ -154,8 +154,8 @@ Hadamard gates to the same qubit leaves the qubit in his original state.
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/hadamard-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/hadamard-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/hadamard-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/hadamard-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/single-qubit-gates.html#hgate">Hadamard gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.h">Hadamard gate - Qiskit documentation</a>
@@ -197,8 +197,8 @@ The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</
 <br /><br />  
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/cnot-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/cnot-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/cnot-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/cnot-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-gates/multiple-qubits-entangled-states.html#cnot">CNOT gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.cx">CNOT gate - Qiskit documentation</a>
@@ -240,8 +240,8 @@ The 3 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/toffoli-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/toffoli-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/toffoli-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/toffoli-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-gates/more-circuit-identities.html#ccx">TOFFOLI gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.toffoli">TOFFOLI gate - Qiskit documentation</a>
@@ -293,8 +293,8 @@ The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</
 <br /><br />
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/controlled-u-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/controlled-u-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/controlled-u-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/controlled-u-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.cu">CU gate - Qiskit documentation</a>
 <br /><br />
@@ -347,8 +347,8 @@ The 3 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/multi-controlled-u-gate/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/multi-controlled-u-gate/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/multi-controlled-u-gate/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/multi-controlled-u-gate/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-states/single-qubit-gates.html#generalU">Unitary gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.u">Unitary gate - Qiskit documentation</a>

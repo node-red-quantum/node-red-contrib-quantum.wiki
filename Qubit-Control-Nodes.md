@@ -14,8 +14,8 @@ the qubit label under the node and passes the qubit as output.
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/output.png" alt="Node output" width="650px"/>
 
 <br /><br />
 
@@ -30,8 +30,8 @@ the qubit label under the node and passes the qubit as output.
 <br /><br />
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.reset">Reset qubit - Qiskit documentation</a>
 <br/><br/>
@@ -57,8 +57,8 @@ that the barrier node will be expecting, before allowing them to continue runnin
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.barrier">Barrier - Qiskit documentation</a>
 <br /><br />
@@ -84,8 +84,8 @@ the user does not have to worry about the physical position of qubits.
 <br/><br/>
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/textbook/ch-gates/more-circuit-identities.html#swapping">SWAP gate - Qiskit textbook</a><br/>
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html#qiskit.circuit.QuantumCircuit.swap">SWAP gate - Qiskit documentation</a>

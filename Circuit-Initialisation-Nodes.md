@@ -36,11 +36,11 @@ The first (visually higher) qubit will be set according to the first bit of the 
 Classical bits, either in a register or as individual bits, are crucial in a quantum circuit to store the result of qubit measurements.
 <br /><br />
 
-#### Input
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/input.png" alt="Node input" width="650"/><br />
+### Input
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/input.png" alt="Node input" width="650px"/><br />
 
-#### Output
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/output.png" alt="Node output" width="650"/>
+### Output
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html">Quantum Circuit - Qiskit documentation</a>
 <br /><br />
@@ -66,8 +66,8 @@ the numbers specified in the <i>Quantum Circuit</i> node's properties.
 <br /><br />
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/output.png" alt="Node output" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/input.png" alt="Node input" width="650px"/><br />
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/output.png" alt="Node output" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumRegister.html#qiskit.circuit.QuantumRegister">Quantum Register - Qiskit documentation</a>
 <br /><br />
@@ -95,7 +95,7 @@ the numbers specified in the <i>Quantum Circuit</i> node's properties.
 <br /><br />
 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/classical-register/input.png" alt="Node input" width="500"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/classical-register/input.png" alt="Node input" width="650px"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.ClassicalRegister.html#qiskit.circuit.ClassicalRegister">Classical Register - Qiskit documentation</a>
 <br /><br />
