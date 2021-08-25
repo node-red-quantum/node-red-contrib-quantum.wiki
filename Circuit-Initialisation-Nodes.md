@@ -1,6 +1,6 @@
 ## Quantum Circuit 
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node initialises a quantum circuit.**
@@ -36,9 +36,11 @@ The first (visually higher) qubit will be set according to the first bit of the 
 Classical bits, either in a register or as individual bits, are crucial in a quantum circuit to store the result of qubit measurements.
 <br /><br />
 
+#### Input
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/input.png" alt="Node input" width="650"/><br />
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/input.png" alt="Node input" width="500"/><br />
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/output.png" alt="Node output" width="500"/>
+#### Output
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-circuit/output.png" alt="Node output" width="650"/>
 
 <a href="https://qiskit.org/documentation/stubs/qiskit.circuit.QuantumCircuit.html">Quantum Circuit - Qiskit documentation</a>
 <br /><br />
@@ -50,7 +52,7 @@ Classical bits, either in a register or as individual bits, are crucial in a qua
 
 ## Quantum Register
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/quantum-register/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node implements a quantum register, storing a given number of qubits, and outputs the corresponding qubit objects.** 
@@ -76,7 +78,7 @@ the numbers specified in the <i>Quantum Circuit</i> node's properties.
 
 ## Classical Register
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/classical-register/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/classical-register/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node implements a classical register, storing a given number of classical bits.**

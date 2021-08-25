@@ -1,6 +1,6 @@
 ## Qubit
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/qubit/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node can be used to improve & simplify the visual structure of the quantum flow.**
@@ -23,7 +23,7 @@ the qubit label under the node and passes the qubit as output.
 
 ## Reset
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/reset/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node resets a qubit back to its initial state: the 0 state.**
@@ -42,7 +42,7 @@ the qubit label under the node and passes the qubit as output.
 
 ## Barrier
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/barrier/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node can be used to control the order in which quantum gates are applied accross multiple qubits.**
@@ -69,7 +69,7 @@ that the barrier node will be expecting, before allowing them to continue runnin
 
 ## SWAP
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/swap/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **The SWAP node swaps the states of the two input qubits.**

@@ -1,6 +1,6 @@
 ## Measure
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/measure/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/measure/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node measures the value of a qubit ('0' or '1') and saves the result on a classical bit.**
@@ -38,7 +38,7 @@ Please measure the qubits at the end of the quantum circuit or reset them after 
 
 ## Bloch Sphere
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/bloch-sphere/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/bloch-sphere/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node is used to generate a bloch sphere representation of the state of each qubit.**
@@ -78,7 +78,7 @@ For more details on the <b>Bloch Sphere</b> representation of qubit states, plea
 
 ## Circuit Diagram
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/circuit-diagram/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/circuit-diagram/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node is used to generate a diagram of your quantum circuit.**
@@ -112,7 +112,7 @@ debugging since it is often easier to visualise a quantum circuit rather than re
 
 ## Script
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/script/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/script/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node is used to generate the python Qiskit script of the quantum circuit.**
@@ -140,7 +140,7 @@ the circuit has not finished running and will wait indefinitely.
 
 ## Local Simulator
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/local-simulator/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/local-simulator/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node simulates the operation of a quantum circuit and returns a simulated output.**
@@ -182,7 +182,7 @@ This node makes use of Qiskit's local QASM simulator.
 
 ## IBM Quantum System
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/ibm-quantum-system/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/ibm-quantum-system/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node sends the quantum circuit to be run on an actual quantum system and outputs the results.**

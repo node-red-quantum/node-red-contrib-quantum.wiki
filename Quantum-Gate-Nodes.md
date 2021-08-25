@@ -2,7 +2,7 @@
 
 ## Identity Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/identity-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/identity-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node applies the identity gate to the input qubit.**
@@ -23,7 +23,7 @@
 
 ## NOT Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/not-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/not-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **Also called the X gate, this node inverses the qubit state: 0 &#8594; 1 & 1 &#8594; 0.**
@@ -44,7 +44,7 @@ In terms of the <b>Bloch Sphere</b>, this corresponds to a reflection of the sph
 
 ## Rotation Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/rotation-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/rotation-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node rotates the input qubit by a given angle about the x, y or z axis.**
@@ -70,7 +70,7 @@ In terms of the <b>Bloch Sphere</b>, this corresponds to a rotation of the spher
 
 ## Phase Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/phase-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/phase-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node allows you to apply a phase of e<sup>i&#955;</sup> to the input qubit.**
@@ -99,7 +99,7 @@ However, in terms of qubit state, a phase shift differs from a z-rotation by a g
 
 ## Unitary Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/unitary-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/unitary-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node applies the unitary (U) quantum gate to the input qubit.**
@@ -133,7 +133,7 @@ the y and z-axis along with a phase shift.
 
 ## Hadamard Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/hadamard-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/hadamard-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node allows you to apply the Hadamard gate.**
@@ -170,7 +170,7 @@ Hadamard gates to the same qubit leaves the qubit in his original state.
 
 ## CNOT Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/cnot-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/cnot-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node allows you to apply a NOT gate to a 'target' qubit if the 'control' qubit is in the '1' state.**
@@ -211,7 +211,7 @@ The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</
 
 ## TOFFOLI Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/toffoli-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/toffoli-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node allows you to apply a NOT gate to a 'target' qubit if the 2 'control' qubits are in the '1' state.**
@@ -253,7 +253,7 @@ The 3 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</
 
 ## Controlled-U Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/controlled-u-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/controlled-u-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node allows you to apply a unitary (U) gate to a 'target' qubit if the 'control' qubit is in the '1' state.**
@@ -306,7 +306,7 @@ The 2 qubits are now connected by a 'spooky' phenomenon called <b>entanglement</
 
 ## Multi-controlled-U Gate
 
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/multi-controlled-u-gate/node-appearance.png" alt="Node appearance" width="100"/>
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/multi-controlled-u-gate/node-appearance.png" alt="Node appearance" width="150px"/>
 <br /><br />
 
 **This node allows you to apply a unitary (U) gate to a 'target' qubit if all 'control' qubits are in the '1' state.**
