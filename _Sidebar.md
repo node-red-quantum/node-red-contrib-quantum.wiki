@@ -22,7 +22,7 @@
          * [Rotation Gate](Quantum-Gate-Nodes/#single-qubit-quantum-gates/##rotation-gate)
          * [Phase Gate](Quantum-Gate-Nodes/#single-qubit-quantum-gates/##phase-gate)
          * [Unitary Gate](Quantum-Gate-Nodes/#single-qubit-quantum-gates/##unitary-gate)
-         * [Hadamard Gate](Quantum-Gate-Nodes/#single-qubit-quantum-gates/##hadamard-gate)
+         * [Hadamard Gate](Quantum-Gate-Nodes/#hadamard-gate)
 
       * [Multi qubits quantum gates](Quantum-Gate-Nodes/#multi-qubits-quantum-gates)
 
