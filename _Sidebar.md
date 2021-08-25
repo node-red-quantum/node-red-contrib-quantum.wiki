@@ -5,6 +5,7 @@
 * [Buidling quantum circuits](Building-Quantum-Circuits)
 
    * [I - Circuit initialisation nodes](Circuit-Initialisation-Nodes)
+      * [Quantum Circuit](Circuit-Initialisation-Nodes/#quantum-circuit)
 
    * [II - Qubit control nodes](Qubit-Control-Nodes)
 
