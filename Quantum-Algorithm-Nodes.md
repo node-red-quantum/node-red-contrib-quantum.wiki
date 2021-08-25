@@ -16,17 +16,3 @@
 <br/><br/>
 
 
-
-
-## Shor's Algorithm
-
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-algorithms-nodes/shors/node-appearance.png" alt="Node appearance" width="150px"/>
-<br /><br />
-
-### Input
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-algorithms-nodes/shors/input.png" alt="Node input" width="650px"/><br />
-
-### Output
-<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-algorithms-nodes/shors/output.png" alt="Node output" width="650px"/>
-
-<br/><br/>
