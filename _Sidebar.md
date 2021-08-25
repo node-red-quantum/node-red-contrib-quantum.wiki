@@ -10,6 +10,10 @@
       * [Classical Register](Circuit-Initialisation-Nodes/#classical-register)
 
    * [II - Qubit control nodes](Qubit-Control-Nodes)
+      * [Qubit](Qubit-Control-Nodes/#qubit)
+      * [Reset](Qubit-Control-Nodes/#reset)
+      * [Barrier](Qubit-Control-Nodes/#barrier)
+      * [SWAP](Qubit-Control-Nodes/#swap)
 
    * [III - Quantum gate nodes](Quantum-Gate-Nodes)
       * [Single qubit quantum gates](Quantum-Gate-Nodes/#single-qubit-quantum-gates)
