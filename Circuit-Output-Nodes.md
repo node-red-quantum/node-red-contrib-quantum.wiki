@@ -199,8 +199,11 @@ This node makes use of Qiskit's local QASM simulator.
 **The quantum backends are provided by IBM Quantum Services.**
 <br /><br />
 
+This node requires an internet connection.
+<br /><br />
+
 <b>1 -</b>
-To do so, you need to open an <a href="https://www.ibm.com/account/">IBMid account</a> (free) and use it to 
+First, you need to open an <a href="https://www.ibm.com/account/">IBMid account</a> (free) and use it to 
 sign in with <a href="https://quantum-computing.ibm.com/">IBM Quantum</a>. From the dashboard, 
 you will be able to copy your API token and paste it into the node's properties. 
 <br/><br/>
