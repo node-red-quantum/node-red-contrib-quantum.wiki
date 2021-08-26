@@ -199,7 +199,7 @@ This node makes use of Qiskit's local QASM simulator.
 **The quantum backends are provided by IBM Quantum Services.**
 <br /><br />
 
-This node requires an internet connection.
+**This node requires an internet connection.**
 <br /><br />
 
 <b>1 -</b>
