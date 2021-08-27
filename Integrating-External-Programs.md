@@ -1,6 +1,6 @@
 This section provides a tutorial on how to integrate your quantum flows with external programs. You can achieve this by using **Node-Red**'s built-in '**Http In**', '**Catch**', '**Function**', and '**Http Response**' nodes.
 
-# Set an HTTP endpoint
+# Set up an HTTP endpoint
 1. First drag and drop a '**Http In**' node to your flow, set the HTTP method to `post`.
 2. Define the URL endpoint from which you wish to trigger the quantum circuit.
 3. Connect the '**Http In**' node to the start of your flow ('**Quantum Circuit**' node for example).
