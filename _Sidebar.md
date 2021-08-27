@@ -43,5 +43,5 @@
 
 * [Integrating external programs](Integrating-External-Programs)
    * [Set an HTTP endpoint](Integrating-External-Programs/#set-an-http-endpoint)
-   * [Trigger the quantum circuit](Integrating-External-Programs/#trigger-the-quantum-circuit)
+   * [Trigger the quantum flow](Integrating-External-Programs/#trigger-the-quantum-flow)
    * [Error handling](Integrating-External-Programs/#error-handling)
