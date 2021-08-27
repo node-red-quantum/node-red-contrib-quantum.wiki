@@ -14,7 +14,7 @@ This section provides a tutorial on how to integrate your quantum flows with ext
     "11": 80
 }
 ```
-# How to trigger the quantum flow
+# Trigger the quantum flow
 To trigger the quantum flow, send an HTTP request to `http[s]://[host-address-of-node-red-instance]/[URL endpoint]`. The request can be:
 * `{payload: {binaryString: [binary string] }}` &#8594; To specify the initial state of the qubits. The binary string must be made of bits (0 or 1) and have a length equal to the number of qubits in the quantum circuit. The first qubit will be initialised according to the first bit of the string etc.
 *  `[anything]` &#8594; To simply run the circuit and receiving the output.
