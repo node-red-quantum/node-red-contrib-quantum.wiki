@@ -1,4 +1,4 @@
-This section provides a tutorial on how to integrate your quantum flows with external programs. You can achieve this by using **Node-Red**'s built-in '**Http In**', '**Catch**', '**Function**', and '**Http Response**' nodes.
+This section provides a tutorial on how to integrate your quantum flows in programs external to Node-RED. You can achieve this by using **Node-Red**'s built-in '**Http In**', '**Catch**', '**Function**', and '**Http Response**' nodes.
 
 # Set up an HTTP endpoint
 1. First drag and drop a '**Http In**' node to your flow, set the HTTP method to `post`.
