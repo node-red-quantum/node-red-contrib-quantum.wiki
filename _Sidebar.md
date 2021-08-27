@@ -40,3 +40,5 @@
 
 * [Pre-defined quantum algorithms](Quantum-Algorithm-Nodes)
    * [Grover's Algorithm](Quantum-Algorithm-Nodes/#grovers-algorithm)
+
+* [Integrating external programs](Integrating-External-Programs)
