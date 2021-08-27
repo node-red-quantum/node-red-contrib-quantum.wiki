@@ -42,3 +42,6 @@
    * [Grover's Algorithm](Quantum-Algorithm-Nodes/#grovers-algorithm)
 
 * [Integrating external programs](Integrating-External-Programs)
+   * [Set an HTTP endpoint](Integrating-External-Programs/#set-an-http-endpoint)
+   * [Trigger the quantum circuit](Integrating-External-Programs/#trigger-the-quantum-circuit)
+   * [Error handling](Integrating-External-Programs/#error-handling)
