@@ -35,11 +35,14 @@
       * [Bloch Sphere](Circuit-Output-Nodes/#bloch-sphere)
       * [Circuit Diagram](Circuit-Output-Nodes/#circuit-diagram)
       * [Script](Circuit-Output-Nodes/#script)
+      * [Histogram Simulator](Circuit-Output-Nodes/#histogram-simulator)
       * [Local Simulator](Circuit-Output-Nodes/#local-simulator)
       * [IBM Quantum System](Circuit-Output-Nodes/#ibm-quantum-system)
 
 * [Pre-defined quantum algorithms](Quantum-Algorithm-Nodes)
    * [Grover's Algorithm](Quantum-Algorithm-Nodes/#grovers-algorithm)
+   * [Shor's Algorithm](Quantum-Algorithm-Nodes/#shors-algorithm)
+
 
 * [Integrating external programs](Integrating-External-Programs)
    * [Set up an HTTP endpoint](Integrating-External-Programs/#set-up-an-http-endpoint)
