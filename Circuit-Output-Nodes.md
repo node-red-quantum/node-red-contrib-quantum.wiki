@@ -145,6 +145,54 @@ the circuit has not finished running and will wait indefinitely.
 
 
 
+## Histogram Simulator
+
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/histogram-simulator/node-appearance.png" alt="Node appearance" width="150px"/>
+<br /><br />
+
+**This node simulates the operation of the quantum circuit and returns a histogram representation of the outputs.**
+<br /><br />
+
+To do so, indicate the number of times you would like to simulate the circuit (shots), 
+place this node at the end of the quantum circuit and 
+connect all qubit objects from the circuit.
+<br />
+If not all qubit objects are connected, the node will assume that 
+the circuit has not finished running and will wait indefinitely.
+<br /><br />
+To visualise the generated diagram into the Node-RED editor, we recommend to download the 
+<a href="https://flows.nodered.org/node/node-red-contrib-image-output">node-red-contrib-image-output</a> 
+module and connect it to the output of the <i>Circuit Diagram</i> node.
+<br /><br />
+The <b>output of a quantum circuit</b> correspond to the value of the classical bits that were set up with the circuit. <br />
+The <i>Measure</i> node is the only node capable of changing a classical bit value. Simulating a quantum circuit
+without any <i>Measure</i> nodes will simply result in all the shots generating the same number: the default classical 
+bits value (e.g. 000 for 3 bits).
+<br /><br />
+The number of shots refers to the number of times the circuit is run to obtain
+a probability distribution of results. This is due to the probabilistic nature of qubit measurements.<br />
+The 'counts' refer to the number of shots that resulted in each output of the circuit.<br />
+For more information about qubit measurements, please refer to the <i>Measure</i> node documentation.
+<br /><br />
+This node makes use of Qiskit's local QASM simulator.
+<br/>
+
+### Input
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/histogram-simulator/input.png" alt="Node input" width="650px"/><br />
+
+### Output
+<img src="https://raw.githubusercontent.com/louislefevre/node-red-contrib-quantum/master/resources/quantum-nodes/histogram-simulator/output.png" alt="Node output" width="650px"/><br />
+
+<a href="https://qiskit.org/documentation/stubs/qiskit.providers.aer.QasmSimulator.html">QASM simulator - Qiskit documentation</a> <br/>
+<a href="https://qiskit.org/documentation/stubs/qiskit.result.Result.html#qiskit.result.Result.get_counts">Counts output - Qiskit documentation</a> <br/>
+<a href="https://qiskit.org/documentation/stubs/qiskit.visualization.plot_histogram.html">Histogram - Qiskit documentation</a>
+<br /><br />
+
+
+
+
+
+
 
 ## Local Simulator
 
