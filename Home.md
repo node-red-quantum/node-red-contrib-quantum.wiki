@@ -1,5 +1,4 @@
-<img style="margin-bottom:30px; margin-right:30px;" src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Node-red-icon.png" alt="Node-RED" height="200px"/>
-<img style="margin-bottom:30px;" src="https://repository-images.githubusercontent.com/161550823/42869700-c4cc-11e9-9e6c-497e53a7d861" alt="Qiskit" height="200px"/>
+<img style="margin-bottom:30px; margin-right:30px;" src="https://avatars.githubusercontent.com/u/89646481?s=200&v=4" alt="Node-RED Quantum logo" height="200px"/>
 
 
 # Welcome to the [Node-RED Quantum](https://flows.nodered.org/node/node-red-contrib-quantum/in/n6j1DdfId4b8) wiki!
