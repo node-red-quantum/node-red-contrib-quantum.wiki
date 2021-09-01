@@ -1,11 +1,9 @@
 
-Node-RED Quantum includes a 'Quantum Algorithm' library of nodes that can be used to leverage the power of quantum computing in classical programs. 
+Node-RED Quantum includes a *'quantum algorithm'* library of nodes that can be used to leverage the power of quantum computing in classical programs. 
 
 The nodes do not require any specific quantum knowledge to be used, except for some initial knowledge on the algorithm itself to have a better understanding of its use.
 
 Those nodes encapsulate all the quantum-related operations so that users just have to input the right data in order to receive the quantum algorithm output. 
-
-<br />
 
 ## Grover's Algorithm
 
