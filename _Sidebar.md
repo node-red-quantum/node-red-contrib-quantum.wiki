@@ -4,16 +4,16 @@
 
 * [Buidling quantum circuits](Building-Quantum-Circuits)
 
-   * [I - Circuit initialisation nodes](Circuit-Initialisation-Nodes)
-      * [Quantum Circuit](Circuit-Initialisation-Nodes/#quantum-circuit)
-      * [Quantum Register](Circuit-Initialisation-Nodes/#quantum-register)
-      * [Classical Register](Circuit-Initialisation-Nodes/#classical-register)
+   * [I - Input nodes](Input-Nodes)
+      * [Quantum Circuit](Input-Nodes/#quantum-circuit)
+      * [Quantum Register](Input-Nodes/#quantum-register)
+      * [Classical Register](Input-Nodes/#classical-register)
 
-   * [II - Qubit control nodes](Qubit-Control-Nodes)
-      * [Qubit](Qubit-Control-Nodes/#qubit)
-      * [Reset](Qubit-Control-Nodes/#reset)
-      * [Barrier](Qubit-Control-Nodes/#barrier)
-      * [SWAP](Qubit-Control-Nodes/#swap)
+   * [II - Qubit nodes](Qubit-Nodes)
+      * [Qubit](Qubit-Nodes/#qubit)
+      * [Reset](Qubit-Nodes/#reset)
+      * [Barrier](Qubit-Nodes/#barrier)
+      * [SWAP](Qubit-Nodes/#swap)
 
    * [III - Quantum gate nodes](Quantum-Gate-Nodes)
       * [Single qubit quantum gates](Quantum-Gate-Nodes/#single-qubit-quantum-gates)
@@ -30,16 +30,19 @@
          * [Controlled-U Gate](Quantum-Gate-Nodes/#controlled-u-gate)
          * [Multi-Controlled-U Gate](Quantum-Gate-Nodes/#multi-controlled-u-gate)
 
-   * [IV - Circuit output nodes](Circuit-Output-Nodes)
-      * [Measure](Circuit-Output-Nodes/#measure)
-      * [Bloch Sphere](Circuit-Output-Nodes/#bloch-sphere)
-      * [Circuit Diagram](Circuit-Output-Nodes/#circuit-diagram)
-      * [Script](Circuit-Output-Nodes/#script)
-      * [Local Simulator](Circuit-Output-Nodes/#local-simulator)
-      * [IBM Quantum System](Circuit-Output-Nodes/#ibm-quantum-system)
+   * [IV - Output nodes](Output-Nodes)
+      * [Measure](Output-Nodes/#measure)
+      * [Bloch Sphere](Output-Nodes/#bloch-sphere)
+      * [Circuit Diagram](Output-Nodes/#circuit-diagram)
+      * [Script](Output-Nodes/#script)
+      * [Histogram Simulator](Output-Nodes/#histogram-simulator)
+      * [Local Simulator](Output-Nodes/#local-simulator)
+      * [IBM Quantum System](Output-Nodes/#ibm-quantum-system)
 
 * [Pre-defined quantum algorithms](Quantum-Algorithm-Nodes)
    * [Grover's Algorithm](Quantum-Algorithm-Nodes/#grovers-algorithm)
+   * [Shor's Algorithm](Quantum-Algorithm-Nodes/#shors-algorithm)
+
 
 * [Integrating external programs](Integrating-External-Programs)
    * [Set up an HTTP endpoint](Integrating-External-Programs/#set-up-an-http-endpoint)
